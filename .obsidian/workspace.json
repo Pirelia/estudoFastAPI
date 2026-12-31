@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "teste.md",
+                "file": "definicao_init.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "teste"
+              "title": "definicao_init"
             }
           }
         ],
@@ -226,8 +226,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5769674b1b6cb1c2",
+  "active": "d563aa6d92a9fe89",
   "lastOpenFiles": [
+    "definicao_init.md",
     "teste.md",
     "Bem-vindo.md",
     "Sem título 1",
