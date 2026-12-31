@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "Bem-vindo"
             }
+          },
+          {
+            "id": "5769674b1b6cb1c2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "teste.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "teste"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "6fc22b67dc9d7f09",
@@ -204,11 +222,16 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "bases:Criar nova base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9848a0673c6bcc34",
+  "active": "d563aa6d92a9fe89",
   "lastOpenFiles": [
-    "Bem-vindo.md"
+    "teste.md",
+    "Bem-vindo.md",
+    "Sem título 1",
+    "Sem título",
+    "teste"
   ]
 }
